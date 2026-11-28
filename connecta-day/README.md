@@ -11,6 +11,7 @@ Colégio Objetivo Sorocaba – **Unidade Centro**. São 12 slides do roteiro + 1
 | `index.html` | A mesma apresentação, na versão em pasta. Só funciona com `assets/` e o vídeo ao lado. |
 | `assets/` | Estilos, script, fontes, logos, ícones e fotos. Não mover nem renomear. |
 | `video-connecta-day.mp4` | Vídeo de 1 minuto do evento (toca no slide 7). Não mover nem renomear. |
+| `Connecta-Day-Template-Agathos.pptx` | Versão em PowerPoint no template oficial de apresentações do Grupo Ágathos: mesmos 12 slides + vídeo embutido, com as falas nas anotações do apresentador. Editável no PowerPoint. |
 | `Connecta-Day-backup.pdf` | Plano B: os 13 slides no estado final, sem vídeo e sem animações. |
 | `prints/` | Prints de conferência de cada slide em 1920×1080. |
 
