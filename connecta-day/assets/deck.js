@@ -42,6 +42,14 @@
   const vslide = document.querySelector('.sv');
   const video = vslide?.querySelector('video.main'), bgv = vslide?.querySelector('video.bgv');
   const live = MODE === 'main';
+  // versão em arquivo único: o vídeo vem embutido em base64 e vira um Blob na abertura
+  const emb = document.getElementById('video-data');
+  if (emb && live && video) {
+    const bin = atob(emb.textContent.trim()), buf = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) buf[i] = bin.charCodeAt(i);
+    const url = URL.createObjectURL(new Blob([buf], { type: 'video/mp4' }));
+    video.src = url; bgv.src = url;
+  }
   if (video && live) {
     video.addEventListener('ended', () => { vslide.classList.add('ended'); bgv.pause(); });
     video.addEventListener('play', () => { vslide.classList.remove('blocked', 'ended'); bgv.currentTime = video.currentTime; bgv.play().catch(() => {}); });
