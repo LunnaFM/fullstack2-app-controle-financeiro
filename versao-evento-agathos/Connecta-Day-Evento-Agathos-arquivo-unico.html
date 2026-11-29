@@ -470,6 +470,16 @@ html[data-mode=print] #stage{position:relative;left:auto;top:auto;margin:0}
 .codigo>img{width:164px;height:164px}
 .rodape-fim{top:908px}
 .rodape-fim span{font-size:19px;letter-spacing:.08em;white-space:nowrap}
+/* encerramento: cartão no gradiente Connecta, foto com moldura branca e leve inclinação */
+.cartao-fim{background:linear-gradient(125deg,#3F7FE0 0%,#7B4FC4 42%,#E5197F 100%);border:0;box-shadow:0 34px 70px rgba(123,79,196,.34),0 10px 24px rgba(26,26,46,.14);overflow:visible}
+.cartao-fim::before{content:"";position:absolute;right:-70px;top:-90px;width:300px;height:300px;border-radius:50%;border:9px solid rgba(255,255,255,.22);pointer-events:none}
+.cartao-fim::after{content:"";position:absolute;right:210px;top:44px;width:26px;height:26px;border-radius:50%;background:#FFC72C;pointer-events:none}
+.cartao-fim{position:absolute} .cartao-fim>*{position:relative;z-index:1}
+.cartao-fim .retrato{background:#fff;padding:9px;transform:rotate(-2.5deg) translateY(-6px);box-shadow:0 22px 44px rgba(26,26,46,.32);height:calc(100% + 26px);margin-top:-18px}
+.dados-fim .nome{color:#fff} .dados-fim .cargo{color:rgba(255,255,255,.94)}
+.codigo{background:#fff;box-shadow:0 14px 30px rgba(26,26,46,.18)}
+.codigo>img{background:#F6F6F8;box-shadow:none}
+.cartao-fim::after{right:150px;top:-13px}
 
 </style>
 </head>
