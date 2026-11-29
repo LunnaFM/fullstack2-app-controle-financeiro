@@ -30,6 +30,7 @@ colunas de "Quem esteve com a gente", e a fala do roteiro sobre a lógica dos tr
 | `Connecta-Day-Evento-Agathos-arquivo-unico.html` | **A apresentação inteira em um arquivo só.** Abre de qualquer lugar. É a opção mais segura para o dia. |
 | `index.html`, `assets/`, `video-connecta-day.mp4` | A versão em pasta. O `index.html` só funciona com os outros dois ao lado. |
 | `Connecta-Day-Evento-Agathos-backup.pdf` | Plano B: as 15 telas no estado final, sem vídeo e sem animações. |
+| `Connecta-Day-Evento-Agathos.pptx` | **Versão em PowerPoint** (49 slides): cada clique do HTML virou um slide, as falas estão nas anotações e o vídeo está embutido (clique para tocar). As telas são imagens, então o texto não é editável no PowerPoint. |
 | `prints/` | Prints de cada tela em 1920×1080 e `todos-os-slides.jpg`. |
 
 ## Como apresentar
