@@ -429,3 +429,8 @@ html[data-mode=print] #stage{position:relative;left:auto;top:auto;margin:0}
 .moldura{background-size:100% 112px}
 .s5 .facts{right:400px;top:858px} .s5 .fact{font-size:25px}
 .s5 .facts{right:360px;top:846px}
+/* sem o slide da programação: o tema de cada momento vai no cabeçalho das colunas de convidados */
+.sx2 .mom{height:96px;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;text-transform:none;letter-spacing:0}
+.sx2 .mom b{font-size:21px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.sx2 .mom span{font-size:25px;font-weight:800;line-height:1.05;letter-spacing:-.01em}
+.sx2 .cols{top:286px} .sx2 .col{height:664px} .sx2 ul{padding:12px 16px;gap:9px} .sx2 li{min-height:118px;padding:8px 16px} .sx2 li img{width:80px;height:80px}

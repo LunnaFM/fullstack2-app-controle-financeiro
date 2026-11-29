@@ -1,4 +1,4 @@
-# Connecta Day — versão "evento" na moldura do Grupo Ágathos (16 telas)
+# Connecta Day — versão "evento" na moldura do Grupo Ágathos (15 telas)
 
 É a versão "evento" (`../versao-evento/`) com o template de apresentações do Grupo Ágathos Educacional por fora
 e a identidade do Connecta por dentro. As outras versões continuam intactas.
@@ -20,13 +20,16 @@ Os slides internos seguem na Inter, embutida.
 **Contraste:** as combinações usadas são as mesmas já conferidas nas outras versões. O vermelho Ágathos sobre branco tem 7,2:1 e o
 branco sobre vermelho, 7,2:1. O laranja do template não é usado com texto nesta versão.
 
+**O slide "A programação: os três momentos" foi retirado a pedido.** O tema de cada momento passou para o cabeçalho das
+colunas de "Quem esteve com a gente", e a fala do roteiro sobre a lógica dos três momentos foi para as anotações desse slide.
+
 ## O que tem na pasta
 
 | Arquivo | Para que serve |
 |---|---|
 | `Connecta-Day-Evento-Agathos-arquivo-unico.html` | **A apresentação inteira em um arquivo só.** Abre de qualquer lugar. É a opção mais segura para o dia. |
 | `index.html`, `assets/`, `video-connecta-day.mp4` | A versão em pasta. O `index.html` só funciona com os outros dois ao lado. |
-| `Connecta-Day-Evento-Agathos-backup.pdf` | Plano B: as 16 telas no estado final, sem vídeo e sem animações. |
+| `Connecta-Day-Evento-Agathos-backup.pdf` | Plano B: as 15 telas no estado final, sem vídeo e sem animações. |
 | `prints/` | Prints de cada tela em 1920×1080 e `todos-os-slides.jpg`. |
 
 ## Como apresentar

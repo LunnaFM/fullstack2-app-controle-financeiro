@@ -11,7 +11,7 @@ def uri(path):
     return f'data:{mime};base64,' + base64.b64encode(p.read_bytes()).decode()
 html = (root / 'index.html').read_text(encoding='utf-8')
 css = (root / 'assets/style.css').read_text(encoding='utf-8')
-css = re.sub(r'url\((fonts/[^)]+)\)', lambda m: f'url({uri("assets/" + m.group(1))})', css)
+css = re.sub(r'url\(((?:fonts|img)/[^)]+)\)', lambda m: f'url({uri("assets/" + m.group(1))})', css)   # fontes e imagens de fundo
 js = (root / 'assets/deck.js').read_text(encoding='utf-8')
 html = html.replace('<link rel="stylesheet" href="assets/style.css">', f'<style>\n{css}\n</style>')
 html = html.replace(' src="video-connecta-day.mp4"', '')
