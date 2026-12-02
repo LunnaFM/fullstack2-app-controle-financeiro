@@ -17,6 +17,7 @@ const categoriaRoutes = require('./routes/categoria.routes');
 const fonteDestinoRoutes = require('./routes/fonteDestino.routes');
 const lancamentoRoutes = require('./routes/lancamento.routes');
 const relatorioRoutes = require('./routes/relatorio.routes');
+const saudeRoutes = require('./routes/saude.routes');
 
 const app = express();
 
@@ -44,6 +45,8 @@ app.use(
   autenticar,
   relatorioRoutes
 );
+
+app.use('/api/saude-financeira', autenticar, saudeRoutes);
 
 // Tratamento de erros
 app.use(rotaNaoEncontrada);

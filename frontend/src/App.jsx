@@ -9,6 +9,7 @@ import Categorias from './pages/Categorias';
 import FontesDestinos from './pages/FontesDestinos';
 import Relatorios from './pages/Relatorios';
 import Faturas from './pages/Faturas';
+import SaudeFinanceira from './pages/SaudeFinanceira';
 
 // Só deixa entrar quem está logado; sem usuário, redireciona para o login.
 function RotaProtegida({ children }) {
@@ -80,6 +81,7 @@ export default function App() {
             <Route path="/fontes-destinos" element={<FontesDestinos />} />
             <Route path="/relatorios" element={<Relatorios />} />
             <Route path="/faturas" element={<Faturas />} />
+            <Route path="/saude-financeira" element={<SaudeFinanceira />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Route>
         </Routes>

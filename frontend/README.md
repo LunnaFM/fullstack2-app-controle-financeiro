@@ -26,13 +26,16 @@ inicie também o back-end conforme o [README principal](../README.md).
 ## Funcionalidades
 
 - **Rotas protegidas** (React Router): visão geral, lançamentos, categorias,
-  fontes/destinos, relatórios e faturas. Sem login, a aplicação volta para `/login`.
+  fontes/destinos, relatórios, faturas e saúde financeira. Sem login, a aplicação volta para `/login`.
 - **Visão geral:** resumo do mês, gráficos Recharts e previsão de faturas.
 - **Lançamentos:** filtros e paginação feitos pela API, totais do período,
   exclusão de "apenas esta parcela" ou "todas as parcelas" e exportação em CSV.
 - **Relatórios e faturas:** exibem os totais calculados no servidor
   (`/api/relatorios/...`), incluindo comparação com o período anterior e limite
   disponível do cartão.
+- **Saúde financeira (desafio):** nota geral, indicadores, gráfico com o saldo
+  realizado e projetado, tabela da projeção e dicas, tudo calculado em
+  `/api/saude-financeira`. A página avisa que as informações são educativas.
 
 ## Verificação
 
@@ -53,7 +56,8 @@ frontend/
 │   │   ├── Layout.jsx              # Barra superior e menu (NavLink) das telas logadas
 │   │   ├── Estados.jsx             # Carregando, erro, lista vazia, avisos e erro de campo
 │   │   ├── RelatorioGraficos.jsx   # Gráficos da visão geral (Recharts)
-│   │   └── GraficosRelatorio.jsx   # Gráficos da tela de relatórios (Recharts)
+│   │   ├── GraficosRelatorio.jsx   # Gráficos da tela de relatórios (Recharts)
+│   │   └── GraficoProjecao.jsx     # Saldo realizado e projetado (saúde financeira)
 │   ├── contexts/
 │   │   └── AuthContext.jsx         # Sessão: usuário, token, login, logout e cadastro
 │   ├── hooks/
@@ -64,7 +68,8 @@ frontend/
 │   │   ├── Lancamentos.jsx
 │   │   ├── Categorias.jsx, FontesDestinos.jsx
 │   │   ├── Relatorios.jsx          # RF7 e RF8
-│   │   └── Faturas.jsx             # RF9
+│   │   ├── Faturas.jsx             # RF9
+│   │   └── SaudeFinanceira.jsx     # Desafio: indicadores, projeção e dicas
 │   └── services/
 │       ├── api.js                  # Cliente HTTP único: token e tratamento de 401
 │       ├── formatacao.js           # Moeda, datas, períodos e máscara de CPF

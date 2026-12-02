@@ -32,7 +32,7 @@ Decisões do grupo:
 │   │   ├── server.js         → cria o app Express, registra middlewares e rotas
 │   │   ├── config/           → variáveis de ambiente e pool do banco
 │   │   ├── middlewares/      → autenticação JWT, validação, rate limit, erros
-│   │   ├── models/           → acesso ao banco (SQL) e regras de negócio
+│   │   ├── models/           → acesso ao banco (SQL) e regras de negócio (inclui saude.js, do desafio)
 │   │   └── routes/           → rotas + controladores
 │   └── tests/                → testes unitários
 ├── frontend/                 → SPA React (veja frontend/README.md)
@@ -127,6 +127,7 @@ Todas as rotas abaixo de `/api`, exceto cadastro e login, exigem o cabeçalho `A
 | GET | `/api/relatorios/categorias?inicio=&fim=` | Relatório por categoria (RF7) | Pronta |
 | GET | `/api/relatorios/fontes-destinos?inicio=&fim=` | Relatório por fonte/destino (RF8) | Pronta |
 | GET | `/api/relatorios/faturas?meses=3` | Fatura aberta + próximas faturas de cada cartão (RF9) | Pronta |
+| GET | `/api/saude-financeira?meses=3&projecao=6` | Indicadores, projeção do saldo e dicas (desafio) | Pronta |
 
 ### Autenticação
 
@@ -171,6 +172,47 @@ Os totais são calculados **no servidor**, com `GROUP BY` e `SUM` no MySQL (`bac
 
 **Escolha de modelagem das parcelas:** cada parcela é gravada como um lançamento, com a data da compra somada de `k − 1` meses (parcela 1 na data da compra, parcela 2 um mês depois...). Assim a regra de fechamento é aplicada igualmente a qualquer lançamento, e os filtros por período da listagem mostram cada parcela no mês em que ela pesa no orçamento.
 
+### Saúde financeira (desafio)
+
+`GET /api/saude-financeira?meses=3&projecao=6` (protegida). Todos os cálculos são feitos no servidor: o MySQL soma os valores por mês (`backend/src/models/SaudeFinanceira.js`) e as regras ficam em funções puras, testadas em `backend/tests/saude.test.js` (`backend/src/models/saude.js`). As contas são feitas em centavos inteiros.
+
+- `meses` (1 a 12, padrão 3): meses **completos** antes do mês atual usados como base. Só os meses que têm algum lançamento entram nas médias, para um usuário novo não ter a média diluída por meses vazios.
+- `projecao` (1 a 12, padrão 6): meses projetados, a partir do mês atual.
+
+**Indicadores e faixas** (cada um recebe `saudavel`, `atencao`, `critico` ou `sem_dados`):
+
+| Indicador | Cálculo | Saudável | Crítico |
+|---|---|---|---|
+| Taxa de poupança | (entradas − saídas) ÷ entradas nos meses da base; também por mês em `historico` | ≥ 20% | < 0% |
+| Reserva de emergência | saldo acumulado até hoje (todas as entradas − saídas registradas) ÷ saída média mensal | ≥ 6 meses | < 3 meses |
+| Comprometimento com cartões | fatura aberta + 2 próximas de todos os cartões ÷ (entrada média × 3) | ≤ 30% | > 50% |
+| Uso do limite dos cartões | limite utilizado ÷ limite total (mesma regra do RF9) | ≤ 30% | > 70% |
+| Renda comprometida com parcelas | parcelas que caem no mês atual ÷ entrada média | ≤ 10% | > 30% |
+| Concentração dos gastos | maior categoria de saída ÷ total de saídas da base | ≤ 40% | > 60% |
+
+Entre as duas faixas, a situação é `atencao`. A **nota geral** (0 a 100) é a média dos indicadores com dados, valendo 100 (saudável), 60 (atenção) e 20 (crítico); a partir de 80 é saudável e abaixo de 50, crítica.
+
+**Projeção do saldo:** parte do saldo acumulado no fim do mês anterior. Para cada mês projetado, as entradas e os gastos **à vista** são a média dos meses da base (ou o valor já lançado no mês, se for maior) e as **parcelas** são o valor exato das parcelas já lançadas para aquele mês. A resposta traz `historico` (saldo realizado no fim de cada mês da base), `projecao` e `parcelasFuturas` (total a pagar, por mês e até quando).
+
+**Dicas** (geradas por regras, com os números do usuário):
+
+| Dica | Quando aparece |
+|---|---|
+| Gastou mais do que recebeu (alerta) | taxa de poupança < 0% |
+| Aumente a taxa de poupança (atenção) | taxa de poupança entre 0% e 20%; informa quanto reduzir por mês para chegar a 20% |
+| Boa taxa de poupança (positivo) | taxa de poupança ≥ 20% |
+| Monte uma reserva (alerta < 3 meses; atenção de 3 a 6) | reserva < 6 meses; informa quanto falta e em quantos meses chega guardando a sobra média |
+| Reserva completa (positivo) | reserva ≥ 6 meses |
+| Faturas pesando na renda (atenção > 30%; alerta > 50%) | comprometimento com cartões > 30% |
+| Limite muito comprometido (atenção > 30%; alerta > 70%) | uso do limite > 30%; cita o cartão mais usado |
+| Parcelas pesando no orçamento (atenção > 10%; alerta > 30%) ou Parcelas futuras (informação) | existem parcelas a pagar; informa o total e o último mês |
+| Gastos concentrados (atenção > 40%; alerta > 60%) | maior categoria > 40% das saídas; informa a economia de reduzir 10% nela |
+| Gastos com uma categoria subiram (atenção) | no último mês da base, a categoria ficou mais de 20% **e** pelo menos R$ 50 acima da média dos meses anteriores |
+| Saldo projetado negativo (alerta) ou Projeção positiva | algum mês projetado fica com saldo < 0; senão, informa o saldo no fim da projeção |
+| Ainda não há dados suficientes (informação) | nenhum lançamento nos meses da base |
+
+As dicas vêm ordenadas por prioridade: alertas, atenção, positivas e informativas. A página avisa, em texto visível, que as informações são **educativas e não constituem recomendação financeira profissional**.
+
 ### Padrão de erro
 
 Todas as respostas de erro têm o mesmo formato; `campos` só aparece em erros de campo:
@@ -194,6 +236,7 @@ SPA em React com uma rota por tela, todas protegidas (sem login, redireciona par
 | `/categorias`, `/fontes-destinos` | Cadastros |
 | `/relatorios` | RF7 e RF8 com tabelas e gráficos |
 | `/faturas` | RF9 por cartão, com limite utilizado e disponível |
+| `/saude-financeira` | Desafio: nota geral, indicadores, gráfico com saldo realizado e projetado, tabela da projeção e dicas |
 
 Todas as chamadas passam por `frontend/src/services/api.js`, que envia o token e, ao receber `401`, faz logout e volta ao login. O `AuthContext` guarda usuário e token (no `localStorage`, para sobreviver ao recarregamento) e expõe `login`, `logout` e `cadastrar`.
 
@@ -221,4 +264,7 @@ curl http://localhost:3000/api/auth/me
 
 # rota protegida com token → 200
 curl http://localhost:3000/api/auth/me -H "Authorization: Bearer <token>"
+
+# saúde financeira (desafio): base de 3 meses, projeção de 6
+curl "http://localhost:3000/api/saude-financeira?meses=3&projecao=6" -H "Authorization: Bearer <token>"
 ```

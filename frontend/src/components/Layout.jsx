@@ -4,6 +4,7 @@ import {
   ArrowLeftRight,
   BarChart3,
   CreditCard,
+  HeartPulse,
   HelpCircle,
   Landmark,
   LayoutDashboard,
@@ -21,6 +22,7 @@ const MENU = [
   { para: '/fontes-destinos', rotulo: 'Fontes / Destinos', Icone: Landmark },
   { para: '/relatorios', rotulo: 'Relatórios', Icone: BarChart3 },
   { para: '/faturas', rotulo: 'Cartões e Faturas', Icone: CreditCard },
+  { para: '/saude-financeira', rotulo: 'Saúde Financeira', Icone: HeartPulse },
 ];
 
 // Estrutura comum das telas autenticadas: barra superior, menu e a página da rota (Outlet).
@@ -87,7 +89,9 @@ export default function Layout() {
               <strong>2. Parcelamento:</strong> só para saídas no cartão de crédito. O valor é dividido em centavos e a
               diferença fica na primeira parcela.<br />
               <strong>3. Fechamento:</strong> compra feita no dia do fechamento ou depois entra na fatura seguinte.<br />
-              <strong>4. Relatórios:</strong> todos os totais são calculados no servidor.
+              <strong>4. Relatórios:</strong> todos os totais são calculados no servidor.<br />
+              <strong>5. Saúde financeira:</strong> indicadores, projeção e dicas calculados no servidor a partir dos
+              seus lançamentos; são informações educativas, não recomendação financeira profissional.
             </p>
           </div>
         )}

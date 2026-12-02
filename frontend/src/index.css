@@ -351,7 +351,7 @@ input.input-error, select.input-error {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  padding: 0.85rem 1.1rem;
+  padding: 0.85rem 0.9rem;
   background: transparent;
   border: none;
   border-bottom: 3px solid transparent;
@@ -917,3 +917,129 @@ a.btn {
 tfoot td {
   border-top: 2px solid var(--forest);
 }
+
+/* ---------------------------------------------------------------------------
+   Saúde financeira (desafio)
+   --------------------------------------------------------------------------- */
+
+.aviso-educativo {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  background: var(--warning-bg);
+  border: 1.5px solid var(--warning-border);
+  border-radius: 2px;
+  color: #78350F;
+  padding: 0.75rem;
+  font-size: 0.85rem;
+  margin-bottom: 1.1rem;
+}
+
+.aviso-educativo svg,
+.dica svg {
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.situacao-saudavel.badge {
+  background: var(--emerald-soft);
+  color: var(--forest);
+  border: 1px solid var(--emerald);
+}
+
+.situacao-atencao.badge {
+  background: var(--warning-bg);
+  color: #78350F;
+  border: 1px solid var(--warning-border);
+}
+
+.situacao-critico.badge {
+  background: var(--danger-soft);
+  color: #7F1D1D;
+  border: 1px solid var(--danger);
+}
+
+.situacao-sem-dados.badge {
+  background: var(--bg-sage);
+  color: var(--text-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+.kpi-card .badge {
+  margin-top: 0.4rem;
+}
+
+.indicadores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.indicador {
+  border: 1.5px solid var(--border-subtle);
+  border-left-width: 5px;
+  border-radius: 2px;
+  padding: 0.9rem 1rem;
+  background: var(--surface);
+}
+
+.indicador.situacao-saudavel { border-left-color: var(--emerald); }
+.indicador.situacao-atencao { border-left-color: var(--warning-border); }
+.indicador.situacao-critico { border-left-color: var(--danger); }
+
+.indicador-topo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.indicador p {
+  margin-top: 0.35rem;
+  font-size: 0.82rem;
+  color: var(--text-main);
+}
+
+.indicador small {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.grafico-projecao {
+  height: 320px;
+  margin-bottom: 1rem;
+}
+
+.lista-dicas {
+  list-style: none;
+  display: grid;
+  gap: 0.7rem;
+  padding: 0;
+  margin: 0;
+}
+
+.dica {
+  display: flex;
+  gap: 0.65rem;
+  padding: 0.8rem 0.9rem;
+  border: 1.5px solid;
+  border-radius: 2px;
+  font-size: 0.86rem;
+}
+
+.dica p {
+  margin-top: 0.2rem;
+}
+
+.dica-alerta { background: var(--danger-soft); border-color: var(--danger); color: #7F1D1D; }
+.dica-atencao { background: var(--warning-bg); border-color: var(--warning-border); color: #78350F; }
+.dica-positivo { background: var(--emerald-soft); border-color: var(--emerald); color: var(--forest); }
+.dica-info { background: #E0F2FE; border-color: #1E6091; color: #0C4A6E; }
