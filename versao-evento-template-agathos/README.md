@@ -1,4 +1,4 @@
-# Connecta Day — versão "evento" no template do Grupo Ágathos (15 telas)
+# Connecta Day — versão "evento" no template do Grupo Ágathos (21 telas)
 
 Segue o template de apresentações do Grupo Ágathos Educacional em todos os slides: capa, faixa de título
 vermelha e laranja alternadas, rodapé com o wordmark e o grafismo, encerramento e fonte Arial.
@@ -7,28 +7,46 @@ As outras versões continuam intactas nas pastas ao lado.
 
 ## Slides
 
-| # | Slide | Layout do template |
-|---|---|---|
-| 1 | Capa | Capa + co-marca Connecta e Objetivo Sorocaba |
-| 2 | O dado que deu origem ao projeto (+60%) | Conteúdo – faixa vermelha |
-| 3 | A resposta: o Connecta | Conteúdo – faixa laranja |
-| 4 | O evento em uma tela | Conteúdo – faixa vermelha |
-| 5 | Cada aluno monta o próprio percurso | Conteúdo – faixa laranja |
-| 6 | Como funcionou para o aluno *(extra)* | Conteúdo – faixa vermelha |
-| 7 | Quem esteve com a gente *(extra)* | Conteúdo – faixa laranja |
-| 8 | Vídeo | Tela cheia (sem equivalente no template) |
-| 9 | O dia em imagens *(extra)* | Conteúdo – faixa vermelha |
-| 10 | O que os alunos levaram | Conteúdo – faixa laranja |
-| 11 | Competência Geral 6 da BNCC | Conteúdo – faixa vermelha |
-| 12 | Habilidades do século XXI, na prática | Conteúdo – faixa laranja |
-| 13 | O que aprendemos | Conteúdo – faixa vermelha |
-| 14 | O que vem na próxima edição | Conteúdo – faixa laranja |
-| 15 | Obrigado | Encerramento, com foto do Reginaldo e QR Codes do LinkedIn e do Instagram |
+| Tela | Slide | 1º slide no PPT | Layout do template |
+|---|---|---|---|
+| 1 | Capa | 1 | Capa + co-marca Connecta e Objetivo Sorocaba |
+| 2 | O dado que deu origem ao projeto (+60%) | 2 | Conteúdo – faixa vermelha |
+| 3 | A resposta: o Connecta | 4 | Conteúdo – faixa laranja |
+| 4 | **As frentes do Connecta** *(novo)* | 7 | Conteúdo – faixa vermelha |
+| 5 | **Do diagnóstico à prática** *(novo)* | 10 | Conteúdo – faixa laranja |
+| 6 | O evento em uma tela | 17 | Conteúdo – faixa vermelha |
+| 7 | Cada aluno monta o próprio percurso | 22 | Conteúdo – faixa laranja |
+| 8 | **O aluno no centro da experiência** *(novo)* | 28 | Conteúdo – faixa vermelha |
+| 9 | Como funcionou para o aluno | 30 | Conteúdo – faixa laranja |
+| 10 | Quem esteve com a gente | 34 | Conteúdo – faixa vermelha |
+| 11 | Vídeo | 38 | Tela cheia (sem equivalente no template) |
+| 12 | O dia em imagens | 40 | Conteúdo – faixa laranja |
+| 13 | O que os alunos levaram | 41 | Conteúdo – faixa vermelha |
+| 14 | **A avaliação de quem participou** *(novo)* | 45 | Conteúdo – faixa laranja |
+| 15 | **Na voz dos estudantes** *(novo)* | 50 | Conteúdo – faixa vermelha |
+| 16 | Competência Geral 6 da BNCC | 56 | Conteúdo – faixa laranja |
+| 17 | Habilidades do século XXI, na prática | 60 | Conteúdo – faixa vermelha |
+| 18 | O que aprendemos | 64 | Conteúdo – faixa laranja |
+| 19 | O que vem na próxima edição | 67 | Conteúdo – faixa vermelha |
+| 20 | **O papel da escola na construção do futuro** *(novo)* | 72 | Conteúdo – faixa laranja |
+| 21 | Obrigado | 74 | Encerramento, com foto do Reginaldo e QR Codes |
 
-**O slide "A programação: os três momentos" foi retirado a pedido.** O tema de cada momento passou para o cabeçalho das
-colunas de "Quem esteve com a gente", e a fala do roteiro sobre a lógica dos três momentos foi para as anotações desse slide.
+No PowerPoint cada clique é um slide, por isso são 74 slides para 21 telas.
 
-Os slides marcados como *extra* não estão no roteiro: os dados vêm do deck original e as anotações trazem só uma sugestão de fala.
+### Ajustes aplicados (documento "Ajustes - slides")
+
+- **Capa:** subtítulo "A escola como espaço de construção de futuros".
+- **O dado:** acrescentado "Pesquisa realizada em 2026 com todos os alunos matriculados no ensino médio".
+- **O evento em uma tela:** "alunos do 9º ano, Ensino Médio e Pré-vestibular inscritos" e "10 painéis".
+- **Como funcionou para o aluno:** retirado o item do ponto extra (ficaram três etapas).
+- **Quem esteve com a gente:** retirada a descrição do Péricles Régis (nome e foto continuam).
+- **O que vem na próxima edição:** acrescentado "Pesquisa prévia para definir as temáticas do evento".
+- **Seis slides novos**, marcados acima. A posição deles foi escolhida pela lógica da fala, porque o documento não indicava.
+
+**Ponto de atenção:** o slide do percurso ("Cada aluno monta o próprio percurso") e o de convidados ainda mostram 11 painéis e 11 convidados,
+enquanto "O evento em uma tela" agora diz 10 painéis. Vale conferir qual painel deve sair dessas duas telas.
+
+O slide "A programação: os três momentos" continua fora, como pedido antes. Os slides novos não têm fala no roteiro: as anotações só indicam os cliques.
 
 ## Paleta, contraste e fonte
 
@@ -45,8 +63,8 @@ Iguais aos da `../versao-agathos/` (o README de lá traz as tabelas completas):
 |---|---|
 | `Connecta-Day-Evento-Template-Agathos-arquivo-unico.html` | **A apresentação inteira em um arquivo só.** Abre de qualquer lugar. É a opção mais segura para o dia. |
 | `index.html`, `assets/`, `video-connecta-day.mp4` | A versão em pasta. O `index.html` só funciona com os outros dois ao lado. |
-| `Connecta-Day-Evento-Template-Agathos-backup.pdf` | Plano B: as 15 telas no estado final, sem vídeo e sem animações. |
-| `Connecta-Day-Evento-Template-Agathos.pptx` | **Versão em PowerPoint** (49 slides): cada clique do HTML virou um slide, as falas estão nas anotações e o vídeo está embutido (clique para tocar). As telas são imagens, então o texto não é editável no PowerPoint. |
+| `Connecta-Day-Evento-Template-Agathos-backup.pdf` | Plano B: as 21 telas no estado final, sem vídeo e sem animações. |
+| `Connecta-Day-Evento-Template-Agathos.pptx` | **Versão em PowerPoint** (74 slides): cada clique do HTML virou um slide, as falas estão nas anotações e o vídeo está embutido (clique para tocar). As telas são imagens, então o texto não é editável no PowerPoint. |
 | `prints/` | Prints de cada tela em 1920×1080 e `todos-os-slides.jpg`. |
 
 ## Como apresentar
@@ -57,9 +75,7 @@ O vídeo toca sozinho com som ao entrar no slide e pausa ao sair; um clique paus
 
 ## Antes de apresentar
 
-- [ ] Confirmar dois nomes que aparecem na tela (slide 7): Silvio Buria e Camilo Leles.
-- [ ] Slide 2: quando a pesquisa foi feita e quantos alunos responderam (`data-preencher="pesquisa"` no `index.html`).
-- [ ] Slide 10: uma ou duas falas de alunos (`data-preencher="fala-aluno"`).
+- [ ] Confirmar dois nomes que aparecem na tela (tela 10): Silvio Buria e Camilo Leles.
 - [ ] Testar os dois QR Codes com o celular.
 
 Depois de editar o `index.html`, rode `python3 build-arquivo-unico.py` nesta pasta e refaça o PDF em `index.html?print=1` (Ctrl+P, sem margens, com gráficos de fundo).
