@@ -7,29 +7,31 @@ As outras versões continuam intactas nas pastas ao lado.
 
 ## Slides
 
-| Tela | Slide | 1º slide no PPT | Layout do template |
-|---|---|---|---|
-| 1 | Capa | 1 | Capa + co-marca Connecta e Objetivo Sorocaba |
-| 2 | O dado que deu origem ao projeto (+60%) | 2 | Conteúdo – faixa vermelha |
-| 3 | A resposta: o Connecta | 4 | Conteúdo – faixa laranja |
-| 4 | **As frentes do Connecta** *(novo)* | 7 | Conteúdo – faixa vermelha |
-| 5 | **Do diagnóstico à prática** *(novo)* | 10 | Conteúdo – faixa laranja |
-| 6 | O evento em uma tela | 17 | Conteúdo – faixa vermelha |
-| 7 | Cada aluno monta o próprio percurso | 22 | Conteúdo – faixa laranja |
-| 8 | **O aluno no centro da experiência** *(novo)* | 28 | Conteúdo – faixa vermelha |
-| 9 | Como funcionou para o aluno | 30 | Conteúdo – faixa laranja |
-| 10 | Quem esteve com a gente | 34 | Conteúdo – faixa vermelha |
-| 11 | Vídeo | 38 | Tela cheia (sem equivalente no template) |
-| 12 | O dia em imagens | 40 | Conteúdo – faixa laranja |
-| 13 | O que os alunos levaram | 41 | Conteúdo – faixa vermelha |
-| 14 | **A avaliação de quem participou** *(novo)* | 45 | Conteúdo – faixa laranja |
-| 15 | **Na voz dos estudantes** *(novo)* | 50 | Conteúdo – faixa vermelha |
-| 16 | Competência Geral 6 da BNCC | 56 | Conteúdo – faixa laranja |
-| 17 | Habilidades do século XXI, na prática | 60 | Conteúdo – faixa vermelha |
-| 18 | O que aprendemos | 64 | Conteúdo – faixa laranja |
-| 19 | O que vem na próxima edição | 67 | Conteúdo – faixa vermelha |
-| 20 | **O papel da escola na construção do futuro** *(novo)* | 72 | Conteúdo – faixa laranja |
-| 21 | Obrigado | 74 | Encerramento, com foto do Reginaldo e QR Codes |
+| Tela | Slide | 1º slide no PPT |
+|---|---|---|
+| 1 | Capa | 1 |
+| 2 | O dado que deu origem ao projeto (+60%) | 2 |
+| 3 | A resposta: o Connecta | 4 |
+| 4 | **As frentes do Connecta** *(novo)* | 7 |
+| 5 | Competência Geral 6 da BNCC | 10 |
+| 6 | **Do diagnóstico à prática** *(novo)* | 14 |
+| 7 | O evento em uma tela | 21 |
+| 8 | Cada aluno monta o próprio percurso | 26 |
+| 9 | **O aluno no centro da experiência** *(novo)* | 32 |
+| 10 | Como funcionou para o aluno | 34 |
+| 11 | Quem esteve com a gente | 38 |
+| 12 | Vídeo | 42 |
+| 13 | O dia em imagens | 44 |
+| 14 | O que os alunos levaram | 45 |
+| 15 | **A avaliação de quem participou** *(novo)* | 49 |
+| 16 | **Na voz dos estudantes** *(novo)* | 54 |
+| 17 | Habilidades do século XXI, na prática | 60 |
+| 18 | O que aprendemos | 64 |
+| 19 | O que vem na próxima edição | 67 |
+| 20 | **O papel da escola na construção do futuro** *(novo)* | 72 |
+| 21 | Obrigado | 74 |
+
+A BNCC vem logo depois da apresentação do Connecta, como no PowerPoint que o Reginaldo reordenou. As faixas vermelha e laranja se alternam a partir da tela 2.
 
 No PowerPoint cada clique é um slide, por isso são 74 slides para 21 telas.
 
