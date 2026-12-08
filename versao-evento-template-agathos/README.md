@@ -48,6 +48,13 @@ enquanto "O evento em uma tela" agora diz 10 painéis. Vale conferir qual painel
 
 O slide "A programação: os três momentos" continua fora, como pedido antes. Os slides novos não têm fala no roteiro: as anotações só indicam os cliques.
 
+### Logos em vermelho
+
+A assinatura Connecta + Objetivo Sorocaba usa o vermelho Ágathos (`#AD1C22`): o logo do Connecta foi recolorido (o ponto amarelo foi mantido)
+e o do Objetivo Sorocaba é o oficial, com o símbolo, recuperado do banner do evento que estava no deck original.
+Dois avisos: o manual da marca Connecta lista "recolorir fora da paleta" como uso incorreto do logotipo, então vale validar com quem cuida da marca;
+e o logo do Objetivo veio de uma imagem pequena, por isso se houver o arquivo original, substitua `assets/img/objetivo-oficial-vermelho.png` e `objetivo-oficial-branco.png`.
+
 ## Paleta, contraste e fonte
 
 Iguais aos da `../versao-agathos/` (o README de lá traz as tabelas completas):

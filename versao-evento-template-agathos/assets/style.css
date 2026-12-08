@@ -367,3 +367,10 @@ html[data-mode=presenter] #viewport{display:none}
 .manifesto span{font:700 30px/1.2 var(--font);margin-top:44px;padding-top:30px;border-top:3px solid rgba(255,255,255,.45)}
 .manifesto span[data-step]{transform:none}
 .frente p{font-size:24px} .pilar{height:310px}
+
+/* assinatura em vermelho Ágathos: Connecta recolorido + logo oficial do Objetivo Sorocaba (com símbolo) */
+.assina i{background:rgba(173,28,34,.35)}
+.capa .assina .ob{width:190px} .rodape-fim .assina .ob{width:180px}
+.sv .assina .ob{width:250px} .sv .assina i{background:rgba(255,255,255,.55)}
+.rodape-fim .assina{gap:24px} .rodape-fim .assina .cn{width:240px} .rodape-fim .assina .ob{width:170px}
+.rodape-fim span{font-size:17px;letter-spacing:.06em}
