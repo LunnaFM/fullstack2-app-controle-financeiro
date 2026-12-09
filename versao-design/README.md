@@ -21,6 +21,8 @@ O Claude Design partiu de uma versão antiga. Em relação ao arquivo dele:
 
 Ficaram, por serem só reorganização do que já existia: "Mais de 6 em cada 10 alunos" (slide do +60%), os rótulos Diagnóstico / Planejamento / Prática na timeline e "Connecta Day · 2026" no encerramento. Se algum não servir, é só avisar.
 
+**Imagens dos cards da próxima edição:** quatro ilustrações desenhadas em vetor para esta apresentação (`assets/img/ilustr-*.svg`), no padrão de cores do Connecta, sem pessoas e sem texto. Não são fotos.
+
 **Ainda em aberto:** "O evento em uma tela" diz 10 painéis, mas o percurso e o slide de convidados mostram 11.
 
 ## Arquivos
