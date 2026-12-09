@@ -27,7 +27,7 @@ Ficaram, por serem só reorganização do que já existia: "Mais de 6 em cada 10
 
 | Arquivo | Para que serve |
 |---|---|
-| `Connecta-Day-Design.pptx` | PowerPoint (74 slides, um por clique), com anotações e vídeo embutido. As telas são imagens: o texto não é editável. |
+| `Connecta-Day-Design.pptx` | PowerPoint (71 slides, um por clique), com anotações e vídeo embutido. As telas são imagens: o texto não é editável. |
 | `Connecta-Day-Design-arquivo-unico.html` | A apresentação inteira em um arquivo só, com animações. Abre de qualquer lugar. |
 | `index.html`, `assets/`, `video-connecta-day.mp4` | Versão em pasta. |
 | `Connecta-Day-Design-backup.pdf` | 21 telas no estado final, sem vídeo e sem animações. |
@@ -37,7 +37,7 @@ Atalhos do HTML: setas, espaço ou clique avançam; **F** tela cheia; **S** modo
 
 ## Onde cada tela começa no PowerPoint
 
-1 Capa · 2 O dado · 4 A resposta: o Connecta · 7 As frentes · 10 BNCC · 14 Do diagnóstico à prática · 21 O evento em uma tela ·
-26 Percurso · 32 O aluno no centro · 34 Como funcionou · 38 Quem esteve com a gente · 42 Vídeo · 44 O dia em imagens ·
-45 O que os alunos levaram · 49 Avaliação · 54 Na voz dos estudantes · 60 Habilidades · 64 O que aprendemos ·
-67 Próxima edição · 72 O papel da escola · 74 Obrigado
+1 Capa · 2 O dado · 4 A resposta: o Connecta · 7 As frentes · 10 BNCC · 14 Do diagnóstico à prática · 18 O evento em uma tela ·
+23 Percurso · 29 O aluno no centro · 31 Como funcionou · 35 Quem esteve com a gente · 39 Vídeo · 41 O dia em imagens ·
+42 O que os alunos levaram · 46 Avaliação · 51 Na voz dos estudantes · 57 Habilidades · 61 O que aprendemos ·
+64 Próxima edição · 69 O papel da escola · 71 Obrigado

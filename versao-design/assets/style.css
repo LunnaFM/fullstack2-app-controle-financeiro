@@ -397,3 +397,6 @@ html[data-mode=print] .cdv video,html[data-mode=preview] .cdv video{display:none
 .cdv .assina .cn{width:380px} .cdv .assina .ob{width:250px} .cdv .assina{gap:30px}
 .cd .assina + span{white-space:nowrap;font-size:18px!important;letter-spacing:2px!important}
 .cd img.topo{object-position:50% 0!important}
+.cd .medalha{position:absolute;left:101px;top:262px;width:440px;height:620px}
+.cd .medalha svg{display:block}
+.cd .medalha-faixa{position:absolute;left:50%;top:428px;transform:translateX(-50%);white-space:nowrap;background:#1C1D33;color:#fff;font:700 31px/1 Arial,"Liberation Sans",sans-serif;padding:22px 36px;border-radius:99px;box-shadow:0 14px 30px rgba(26,26,46,.3);box-sizing:border-box}
