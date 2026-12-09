@@ -396,3 +396,4 @@ html[data-mode=print] .cdv video,html[data-mode=preview] .cdv video{display:none
 .cd .capa-ass .cn{width:330px} .cd .capa-ass .ob{width:200px} .cd .capa-ass{gap:30px}
 .cdv .assina .cn{width:380px} .cdv .assina .ob{width:250px} .cdv .assina{gap:30px}
 .cd .assina + span{white-space:nowrap;font-size:18px!important;letter-spacing:2px!important}
+.cd img.topo{object-position:50% 0!important}
